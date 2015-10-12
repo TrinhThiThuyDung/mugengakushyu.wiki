@@ -8,3 +8,13 @@
 |パスワード|	Password|	varchar(16)|	not null|
 |年齢　|　	Age|	int|	not null|
 |ランク　|	Rank|	int|	not null|	0	|
+
+
+***
+### Logテーブル
+
+***
+|カラム名|	物理名	|型|	NULL|	初期値	|インデックス|
+|:------:|:-------:|:--:|:---:|:------:|:---------:|
+|User_id|user_id|	int|	Not null|
+|content|	content|	date time||		null|
