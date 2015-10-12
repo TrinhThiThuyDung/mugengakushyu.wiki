@@ -16,5 +16,5 @@
 ***
 |カラム名|	物理名	|型|	NULL|	初期値	|インデックス|
 |:------:|:-------:|:--:|:---:|:------:|:---------:|
-|User_id|user_id|	int|	Not null|
+|User_id|user_id|	int|	Not null||PK|
 |content|	content|	date time||		null|
